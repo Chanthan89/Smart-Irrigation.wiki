@@ -1,0 +1,3 @@
+Welcome to the Smart-Irrigation-Using-Zigbee wiki!
+1. Link for save data from arduino to card
+https://create.arduino.cc/projecthub/electropeak/sd-card-module-with-arduino-how-to-read-write-data-37f390
